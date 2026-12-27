@@ -1,0 +1,1 @@
+Forecast: play(finished / opened, 100) with the phones of week 1. For the result, keep the phones of the new file and call people_by with the column version. For all phones, add up the rows of that table.

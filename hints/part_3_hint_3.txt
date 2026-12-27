@@ -1,0 +1,1 @@
+For the group that fell, take its share from week 1 and its number of people with an open form in week 2: play(finished / opened, people). Is the real number of week 2 inside the range? If the function counts taps, change the last word of the count to nunique().

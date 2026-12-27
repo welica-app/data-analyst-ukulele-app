@@ -1,0 +1,1 @@
+def people_at(taps, step): then rows = taps[taps["step"] == step] and return rows["person"].nunique(). For the first screen, compare open_form / open_app in both weeks. Did that share change?

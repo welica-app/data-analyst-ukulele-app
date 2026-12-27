@@ -1,0 +1,1 @@
+Look at the example with the ticket machine. One line picks the rows of one step. Another word counts each person only once.

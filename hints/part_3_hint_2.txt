@@ -1,0 +1,1 @@
+Pick one week first, then call your function on it: week_1 = taps[taps["week"] == 1] and people_by(week_1, "device"). The tool shares turns the table into percent. Look for a share that falls in one group and stays in the other.

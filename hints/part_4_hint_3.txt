@@ -1,0 +1,1 @@
+Look only at people with the same version. Does the source change their share? Then look only at people with the same source. Does the version change it? The reason that still makes a difference is the better one. Then ask what else could differ between those phones.

@@ -1,0 +1,1 @@
+For the brief, think of person 9. What must one number in the table do with their three taps on open_form? For the place, look only at the step from open_form to finish_form.

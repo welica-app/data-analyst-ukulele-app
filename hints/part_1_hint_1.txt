@@ -1,0 +1,1 @@
+Look at person 9. How many rows do they have, and how many people are they?

@@ -1,0 +1,1 @@
+Your function needs two lines: pick the rows of the step, then return the number of different people. Give it the taps of one week, and it answers for that week.
